@@ -27,8 +27,8 @@ Note that the names and contents of the different levels of seed jobs can be con
 
 See the following sections for more information:
 
-* [Installation](Installation.md)
-* [Configuration](Configuration.md)
-* [Generation of pipelines](Generation.md)
-* [Triggering of pipelines](Triggering.md)
-* [Development](Development.md)
+* [Installation](Installation)
+* [Configuration](Configuration)
+* [Generation of pipelines](Generation)
+* [Triggering of pipelines](Triggering)
+* [Development](Development)
