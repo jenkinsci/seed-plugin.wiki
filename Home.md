@@ -1,1 +1,34 @@
-Welcome to the seed-plugin wiki!
+Seed Jenkins plug-in
+====================
+
+The Seed project aims to help automating the generation and management of pipelines
+for branches of a project in Jenkins.
+
+Its behaviour is illustrated by the diagram below:
+
+```
+seed*
+project/
+   project-seed*
+   branch-x/
+      branch-x-seed*
+      (branch-x-pipeline-jobs*)
+```
+
+* having an initial _Seed_ job to generate/update _Project seed_ jobs
+* each project is hold in its own [folder](https://wiki.jenkins-ci.org/display/JENKINS/CloudBees+Folders+Plugin)
+* the _Project seed_ job is used to generate/update one _Branch seed_ job for a given branch
+* each branch is hold in its own [folder](https://wiki.jenkins-ci.org/display/JENKINS/CloudBees+Folders+Plugin)
+* the _Branch seed_ job is used to generate/update the pipeline for the branch
+
+Those jobs can be triggered automatically when some _events_ are received on some _connectors_.
+
+Note that the names and contents of the different levels of seed jobs can be configured to suit your needs.
+
+See the following sections for more information:
+
+* [Installation](Installation.md)
+* [Configuration](Configuration.md)
+* [Generation of pipelines](Generation.md)
+* [Triggering of pipelines](Triggering.md)
+* [Development](Development.md)
