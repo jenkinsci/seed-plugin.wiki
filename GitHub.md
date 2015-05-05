@@ -26,7 +26,7 @@ On your project GitHub page, go to the _Settings_ and to the _Webhooks & Service
 
 In the _Webhooks_ panel, click on the _Add webhook_ button (your GitHub password might be asked to confirm).
 
-In the _Payload URL_, enter `http://<jenkins>:<port>/seed-github` where `jenkins` is the host name of your Jenkins instance, and `port` its port it runs on.
+In the _Payload URL_, enter `http://<jenkins>:<port>/seed-github/` where `jenkins` is the host name of your Jenkins instance, and `port` its port it runs on. Note also the trailing slash.
 
 Leave the _Content type_ to `application/json`.
 
