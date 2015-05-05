@@ -33,8 +33,8 @@ The way to send events to the Seed Jenkins plug-in can done using _connectors_.
 
 Two connectors are supported, but other ones can be added using [extensions](Extensions):
 
-* [HTTP API](connector/HTTP)
-* [GitHub Web hook](connector/GitHub)
+* [HTTP API](HTTP)
+* [GitHub Web hook](GitHub)
 
 ## See also
 
