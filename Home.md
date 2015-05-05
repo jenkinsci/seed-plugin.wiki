@@ -6,14 +6,7 @@ for branches of a project in Jenkins.
 
 Its behaviour is illustrated by the diagram below:
 
-```
-seed*
-project/
-   project-seed*
-   branch-x/
-      branch-x-seed*
-      (branch-x-pipeline-jobs*)
-```
+![Implementation overview](https://raw.githubusercontent.com/wiki/nemerosa/seed-plugin/Implementation_Overview.png)
 
 * having an initial _Seed_ job to generate/update _Project seed_ jobs
 * each project is hold in its own [folder](https://wiki.jenkins-ci.org/display/JENKINS/CloudBees+Folders+Plugin)
