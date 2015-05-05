@@ -116,6 +116,14 @@ projects:
 
 In this sample, the `test` project uses the `custom` branch strategy, which defines a different naming strategy for the seed jobs. See "[Branch strategies](Branch strategies)" for more details.
 
+## Default configuration
+
+If no YAML is defined, this is still a valid configuration. Default parameters are:
+
+* projects are automatically configured using the project ID given to the seed connectors or generators
+* the default [branch strategy](Branch strategies) is `seed`
+* [HTTP](HTTP) and [GitHub](GitHub) connectors are automatically configured and not secured
+
 ## See also
 
 * [Branch strategies](Branch strategies)
