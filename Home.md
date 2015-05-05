@@ -25,3 +25,4 @@ See the following sections for more information:
 * [Generation of pipelines](Generation)
 * [Triggering of pipelines](Triggering)
 * [Development](Development)
+* [Extensions](Extensions)
