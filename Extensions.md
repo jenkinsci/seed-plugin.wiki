@@ -8,7 +8,7 @@ You are free to define any other additional step you need in this job, and/or to
 
 ## Adding steps to the branch seed job
 
-> To be documented
+See the [pipeline extensions documentation](Pipeline extensions) to know how to have specific steps added to a branch seed job.
 
 ## Jenkins extension points
 
@@ -28,4 +28,5 @@ You are free to define any other additional step you need in this job, and/or to
 
 * [Installation](Installation)
 * [Development](Development)
+* [Pipeline extensions](Pipeline extensions)
 * [Pipeline library](Pipeline library)
