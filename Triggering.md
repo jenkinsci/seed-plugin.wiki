@@ -36,6 +36,15 @@ Two connectors are supported, but other ones can be added using [extensions](Ext
 * [HTTP API](HTTP)
 * [GitHub Web hook](GitHub)
 
+## Automatic triggers
+
+By default, triggering the _project seed_ will of course create a _branch seed_ but also:
+
+1. trigger the _branch seed_ immediately after its creation
+1. trigger the branch pipeline
+
+In the same spirit, each time the _branch seed_ is fired, the branch pipeline will also be triggered upon creation.
+
 ## See also
 
 * [Configuration](Configuration)
