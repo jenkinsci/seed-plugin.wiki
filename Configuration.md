@@ -126,4 +126,5 @@ If no YAML is defined, this is still a valid configuration. Default parameters a
 
 ## See also
 
+* [Authorisations](Authorisations)
 * [Branch strategies](Branch strategies)
