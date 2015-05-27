@@ -30,6 +30,7 @@ Raw parameters (seed generator input + scm branch):
 * `PROJECT_CLASS`
 * `PROJECT_SCM_TYPE`
 * `PROJECT_SCM_URL`
+* `PROJECT_SCM_CREDENTIALS` - UUID of the [Jenkins credentials](SCM credentials) to use
 * `BRANCH` - basic branch name in the SCM, like branches/xxx in SVN
 
 Computed parameters:
@@ -124,4 +125,5 @@ The `seed.groovy` file will be available as a resource in the `artifact.jar` fil
 ## See also
 
 * [Configuration](Configuration)
+* [SCM credentials](SCM credentials)
 * [Creating a pipeline library](Pipeline library)

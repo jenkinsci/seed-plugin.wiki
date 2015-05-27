@@ -17,6 +17,7 @@ Create a _Freestyle project_ job, using any name  - but I think _seed_ is a good
 * a typical seed project will have parameters. Not all of them are required, according to your needs. Typical parameters will be:
   * `PROJECT` - the ID of the project to create a project seed for
   * `PROJECT_SCM_URL` - the SVN or Git URL of the project
+  * `PROJECT_SCM_CREDENTIALS` - UUID of the Jenkins credentials to use (see [SCM credentials](SCM credentials))
   * less typical parameters are:
     * `PROJECT_CLASS` - the additional [project class](Configuration) to apply to your projet's configuration
     * `PROJECT_SCM_TYPE` - the type of SCM to use (`git` or `svn`) if variable from one project to the other
@@ -29,4 +30,5 @@ In this sample, the SCM type is fixed to `git` while all other values depend on 
 ## See also
 
 * [Configuration](Configuration)
+* [SCM credentials](SCM credentials)
 * [Extensions](Extensions)
