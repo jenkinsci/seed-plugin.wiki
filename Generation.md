@@ -17,6 +17,12 @@ The properties are the following:
 
 * `seed.dsl.libraries` - a comma-separated list of [dependency notations](http://gradle.org), used to download JAR libraries that can then be referred from the DSL script - it defaults to nothing (empty list)
 
+Example:
+
+```
+seed.dsl.libraries = com.yourcompany:your-dsl-library:a-version
+```
+
 > Note that all transitive dependencies of the declared libraries will also be downloaded.
 
 * `seed.dsl.repository` - a URL to a repository to download the libraries from. It defaults to none, meaning that the libraries are downloaded from the Maven Central repository. If the property is prefixed by `flat:`, the rest of the property is taken as a file path (relative to the `seed` directory), used as a [flat repository](http://gradle.org)
