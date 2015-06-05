@@ -14,11 +14,32 @@ See the [pipeline extensions documentation](Pipeline extensions) to know how to 
 
 ### Branch strategies
 
-> To be documented
+See [Branch strategies](Branch strategies).
 
 ### Branch strategies loaders
 
 > To be documented
+
+### Branch additional parameters
+
+By default, the _branch seed_ and the underlying _branch pipeline generator_ are passed only the default Seed parameters, like `BRANCH` and `SEED_BRANCH`.
+
+It is possible to allow for additional parameters which are entered at _project seed_ level and then propagated at lower levels.
+
+This is done at [configuration](Configuration) level - by declaring `branch-parameters` at project, class or global level. Each parameter is a name and a description. Parameters will be entered as string parameters.
+
+For example:
+
+```yaml
+classes:
+   - id: my-class
+     branch-parameters:
+        BRANCH_PARAM: Additional parameter
+```
+
+For a project using the `my-class` class, when its _project seed_ job is fired, an additional parameter `BRANCH_PARAM` will be requested, on top of the Seed default `BRANCH` parameter.
+
+This `BRANCH_PARAM` value will be available in the _branch seed_ parameter and also in the pipeline script, like in `seed/seed.groovy`.
 
 ### Additional SCM support
 
