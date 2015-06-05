@@ -41,6 +41,10 @@ For a project using the `my-class` class, when its _project seed_ job is fired, 
 
 This `BRANCH_PARAM` value will be available in the _branch seed_ parameter and also in the pipeline script, like in `seed/seed.groovy`.
 
+### Branch SCM path
+
+See [Branch SCM path](Branch SCM path).
+
 ### Additional SCM support
 
 > To be implemented and documented
