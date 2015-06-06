@@ -10,6 +10,10 @@ You are free to define any other additional step you need in this job, and/or to
 
 See the [pipeline extensions documentation](Pipeline extensions) to know how to have specific steps added to a branch seed job.
 
+## Adding steps to the project seed job
+
+See the [project extensions documentation](Project extensions) to know how to have specific steps added to a project seed job.
+
 ## Jenkins extension points
 
 ### Branch strategies

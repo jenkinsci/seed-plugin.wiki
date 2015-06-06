@@ -4,7 +4,7 @@ In some contexts, some additional steps might need to be added in order to setup
 
 ## Configuration
 
-The list of pipeline extensions is defined at global level, at class level or at project level, using the `pipeline-extensions` list. Each item in this list must have:
+The list of pipeline extensions is defined at global level, at class level or at project level, using the `extensions` list. Each item in this list must have:
 
 * an `id` which uniquely identifies the extension
 * a `dsl` string which contains the [DSL fragment](https://wiki.jenkins-ci.org/display/JENKINS/Job+DSL+Plugin) to insert into the branch seed job
@@ -18,7 +18,7 @@ A project or a project class can then refer to this extension ID in the `pipelin
 Declare an extension and a class which refers to it:
 
 ```yaml
-pipeline-extensions:
+extensions:
   - id: ontrack
     dsl: |
       configure { node ->
