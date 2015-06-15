@@ -18,7 +18,7 @@ To enable this feature on a project, you can [configure](Configuration) the proj
 ```yaml
 classes:
    - id: my-class
-   branch-scm: yes
+     branch-scm: yes
 ```
 
 For a project which has this parameter set to `yes`, an additional `BRANCH_SCM` parameter is available when generating or updating a branch from the _project seed_. This parameter is used in the _branch seed_ to download the [Seed configuration](Generation) and is available for the branch pipeline script.
