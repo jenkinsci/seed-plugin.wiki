@@ -49,6 +49,10 @@ This `BRANCH_PARAM` value will be available in the _branch seed_ parameter and a
 
 See [Branch SCM path](Branch SCM path).
 
+### connectors
+
+By default, only [GitHub WebHooks](GitHub) and [HTTP](HTTP) connectors are supported, but custom ones can be added. See the [connector documentation](Connectors) for more information.
+
 ### Additional SCM support
 
 > To be implemented and documented. At the moment, only Git and Subversion are supported out of the box.
@@ -57,5 +61,6 @@ See [Branch SCM path](Branch SCM path).
 
 * [Installation](Installation)
 * [Development](Development)
+* [Connectors](Connectors)
 * [Pipeline extensions](Pipeline extensions)
 * [Pipeline library](Pipeline library)

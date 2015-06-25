@@ -48,3 +48,4 @@ In the same spirit, each time the _branch seed_ is fired, the branch pipeline wi
 ## See also
 
 * [Configuration](Configuration)
+* [Connectors](Connectors)
