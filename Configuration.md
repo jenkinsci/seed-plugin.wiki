@@ -20,7 +20,7 @@ The YAML settings will be used to configure the projects and their branch struct
 * [naming strategies](Branch strategies) for the folders, the seed jobs and the pipeline starting jobs
 * [extensions](Extensions) for the project or branch seed jobs
 
-On the other hand, the pipeline generation configuration is done using a `seed.groovy` or `seed.properties` file, stored directly in the branch.
+On the other hand, the pipeline generation configuration is done using a `seed.groovy` or `seed.properties` file, stored directly in the branch. See the [generation documentation](Generation) for more details.
 
 ## Settings
 
