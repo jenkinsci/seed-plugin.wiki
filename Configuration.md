@@ -13,6 +13,20 @@ in the Jenkins global settings:
 
 ## Overview
 
+This global configuration must not be confused with the [generation configuration](Generation), stored at branch level, to configure the actual generation of pipelines.
+
+This is explained by the figure below:
+
+![Configuration overview](Overview_Configuration.png)
+
+The YAML settings will be used to configure the projects and their branch structure, using:
+* [naming strategies](Branch strategies) for the folders, the seed jobs and the pipeline starting jobs
+* [extensions](Extensions) for the project or branch seed jobs
+
+On the other hand, the pipeline generation configuration is done using a `seed.groovy` or `seed.properties` file, stored directly in the branch.
+
+## Settings
+
 The configuration parameters are available:
 
 * globally - at the root of the YAML file

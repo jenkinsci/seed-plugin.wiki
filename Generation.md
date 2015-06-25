@@ -1,6 +1,3 @@
-Generation of pipelines
-=======================
-
 The _branch seed_ job is responsible for the (re)generation of a branch pipeline.
 
 In the absence of any particular setup, the Seed plug-in will execute any `seed/seed.groovy` [Job DSL](https://wiki.jenkins-ci.org/display/JENKINS/Job+DSL+Plugin) script. No additional library is associated to this script and it must run in standalone mode.
@@ -130,6 +127,6 @@ The `seed.groovy` file will be available as a resource in the `artifact.jar` fil
 
 ## See also
 
-* [Configuration](Configuration)
+* [Global configuration](Configuration)
 * [SCM credentials](SCM credentials)
 * [Creating a pipeline library](Pipeline library)
