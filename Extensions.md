@@ -51,7 +51,7 @@ See [Branch SCM path](Branch SCM path).
 
 ### Additional SCM support
 
-> To be implemented and documented
+> To be implemented and documented. At the moment, only Git and Subversion are supported out of the box.
 
 ## See also
 

@@ -14,7 +14,7 @@ Its behaviour is illustrated by the diagram below:
 * each branch is hold in its own [folder](https://wiki.jenkins-ci.org/display/JENKINS/CloudBees+Folders+Plugin)
 * the _Branch seed_ job is used to generate/update the pipeline for the branch
 
-Those jobs can be triggered automatically when some _events_ are received on some _connectors_.
+Those jobs can be triggered automatically when some _events_ are received on some _connectors_. Two connectors are supported by default: [GitHub WebHooks](GitHub) and [HTTP](HTTP). Other can be added using [extensions](Extensions).
 
 Note that the names and contents of the different levels of seed jobs can be configured to suit your needs.
 
