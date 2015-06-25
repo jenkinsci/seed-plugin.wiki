@@ -1,6 +1,3 @@
-Seed configuration
-==================
-
 The Seed plug-in is configured using a YAML structure, provided using:
 
 * a file
@@ -140,5 +137,6 @@ If no YAML is defined, this is still a valid configuration. Default parameters a
 
 ## See also
 
+* [Installation](Installation)
 * [Authorisations](Authorisations)
 * [Branch strategies](Branch strategies)
