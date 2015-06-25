@@ -79,6 +79,26 @@ Sample:
 curl -X POST http://localhost/jenkins/seed-http/commit?project=PROJECT&branch=BRANCH&commit=aef456
 ```
 
+## Security
+
+To enable security, generate a secure token using your favourite tool and store it in your Seed configuration. It's better to use a distinct token per project, but nothing prevents you to store it in the global configuration:
+
+```yaml
+# Global key (if needed)
+http-secret-key: ABCDEF
+projects:
+   - id: test
+     http-secret-key: GHIJKL
+```
+
+The token must then be passed as a `X-Seed-Token` HTTP header. For example, using Curl:
+
+```bash
+curl -X POST \
+   -H "X-Seed-Token: GHIJKL" \
+   http://localhost/jenkins/seed-http/commit?project=test&branch=master&commit=aef456
+```
+
 ## See also
 
 * [GitHub connector](GitHub)
