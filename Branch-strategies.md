@@ -74,3 +74,5 @@ The `custom-pipeline` defines a class of projects using the `custom` branch stra
 ## See also
 
 * [Configuration](Configuration)
+* [Branch strategies loaders](Branch strategies loaders)
+* [Extensions](Extensions)

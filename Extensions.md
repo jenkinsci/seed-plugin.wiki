@@ -22,7 +22,7 @@ See [Branch strategies](Branch strategies).
 
 ### Branch strategies loaders
 
-> To be documented
+See [Branch strategies loaders](Branch strategies loaders).
 
 ### Branch additional parameters
 
