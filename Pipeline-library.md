@@ -2,7 +2,7 @@ A pipeline library can be used to reuse and secure the [generation of pipelines]
 
 A pipeline library is just a JAR file (and a list of dependencies) which defines a `seed.groovy` DSL file as a resource.
 
-As an example, you can have a look at the [Seed pipeline demo](https://github.com/nemerosa/seed-plugin/tree/master/seed-pipeline-demo).
+As an example, you can have a look at the [Seed pipeline demo](https://github.com/jenkinsci/seed-plugin/tree/master/seed-pipeline-demo).
 
 ## Hints
 

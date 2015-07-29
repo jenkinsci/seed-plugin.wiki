@@ -45,7 +45,7 @@ Computed parameters:
 
 ### Simple DSL script
 
-In your branch, like for the [Seed plugin itself](https://github.com/nemerosa/seed-plugin/blob/master/seed/seed.groovy):
+In your branch, like for the [Seed plugin itself](https://github.com/jenkinsci/seed-plugin/blob/master/seed/seed.groovy):
 
 ```
 seed/
