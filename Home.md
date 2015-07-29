@@ -6,7 +6,7 @@ for branches of a project in Jenkins.
 
 This allows a separation a responsibilities:
 
-![Overview teams](Overview_Teams.png)
+![Overview teams](Overview-Teams.png)
 
 * the Jenkins team designs and tests pipeline libraries...
 * the development teams use and configure those pipeline libraries for their projects.
