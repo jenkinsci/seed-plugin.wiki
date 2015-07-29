@@ -13,7 +13,7 @@ This allows a separation a responsibilities:
 
 Its behaviour is illustrated by the diagram below:
 
-![Implementation overview](ImplementationOverview.png)
+![Implementation overview](https://raw.githubusercontent.com/wiki/jenkinsci/seed-plugin/ImplementationOverview.png)
 
 * having an initial _Seed_ job to generate/update _Project seed_ jobs
 * each project is hold in its own [folder](https://wiki.jenkins-ci.org/display/JENKINS/CloudBees+Folders+Plugin)
