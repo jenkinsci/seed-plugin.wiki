@@ -6,7 +6,7 @@ for branches of a project in Jenkins.
 
 This allows a separation a responsibilities:
 
-![Overview teams](TeamWork.png)
+![Overview teams](https://raw.githubusercontent.com/wiki/jenkinsci/seed-plugin/TeamWork.png)
 
 * the Jenkins team designs and tests pipeline libraries...
 * the development teams use and configure those pipeline libraries for their projects.
