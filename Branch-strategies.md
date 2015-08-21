@@ -45,6 +45,7 @@ A custom strategy is declared in the [`strategies` section] of the configuration
 In all expressions, the following replacements are taken into account:
 
 * `${PROJECT}` or `${BRANCH}` - name of the project or the branch in `UPPERCASE`
+* `${PROJECT_}` or `${BRANCH_}` - name of the project or the branch in `UPPERCASE` and dashes (`-`) are replaced by underscores (`_`)
 * `${project}` or `${branch}` - name of the project or the branch in `lowercase`
 * `${Project}` or `${Branch}` - name of the project or the branch, capitalised
 * any other unsupported replacement expression will be left as is
