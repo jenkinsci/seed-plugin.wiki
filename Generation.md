@@ -23,7 +23,7 @@ seed.dsl.libraries = com.yourcompany:your-dsl-library:a-version
 > Note that all transitive dependencies of the declared libraries will also be downloaded.
 
 * `seed.dsl.repository` - a URL to a repository to download the libraries from. It defaults to none, meaning that the libraries are downloaded from the Maven Central repository. If the property is prefixed by `flat:`, the rest of the property is taken as a file path (relative to the `seed` directory), used as a [flat repository](http://gradle.org)
-* `seed.dsl.repository.user` and `seed.dsl.repository.password` - optional user and password to use to connect to the Seed repository, if defined. Its value is evaluated using the Jenkins context and can therefore use environment variables, like `${MY_REPOSITORY_USER}`, defined globally.
+* `seed.dsl.repository.user` and `seed.dsl.repository.password` - optional user and password to use to connect to the Seed repository, if defined. Its value is evaluated using the Jenkins context and can therefore use environment variables, like `${MY_REPOSITORY_USER}`, defined globally (from 0.15.0)
 * `seed.dsl.script.jar` - defines the library which contains the DSL script to execute. If not defined, the script is assumed to be provided by the branch, directly in `seed/seed.groovy`
 * `seed.dsl.script.location` - defines the path to the DSL script in the JAR defined above. It defaults to `seed.groovy` - see the [documentation](Pipeline library) to know how to define a pipeline library
 
