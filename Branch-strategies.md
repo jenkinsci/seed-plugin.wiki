@@ -10,6 +10,8 @@ The _normalised_ branch name is the name of the branch without any special chara
 
 ## Default strategy parameters
 
+> The following parameters must be provided by the project or its class(es).
+
 Job paths:
 
 * `seed` defines the path to the _project seed_. It defaults to `project/project-seed` where `project` is the `name` of the project
