@@ -135,6 +135,10 @@ If no YAML is defined, this is still a valid configuration. Default parameters a
 * the default [branch strategy](Branch strategies) is `seed`
 * [HTTP](HTTP) and [GitHub](GitHub) connectors are automatically configured and not secured
 
+## Configuration parameters
+
+See [Configuration parameters](Configuration parameters) for the list of all configuration parameters.
+
 ## See also
 
 * [Installation](Installation)

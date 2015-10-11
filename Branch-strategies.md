@@ -18,16 +18,6 @@ Job paths:
 * `pipeline-seed` defines the path to a _branch seed_ job. It defaults to `project/project-branch/project-branch-seed`, where `project` is the `name` of the project and `branch` is the _normalised_ branch name
 * `pipeline-start` defines the path to a _branch pipeline_ start job. It defaults to `project/project-branch/project-branch-build`, where `project` is the `name` of the project and `branch` is the _normalised_ branch name
 
-Behaviour parameters:
-
-* `pipeline-delete` - defaults to `yes` - if `yes`, the whole branch folder (seed + pipeline jobs) is deleted. If `no`, only the branch seed job is deleted.
-* `pipeline-auto` - defaults to `yes` - if `yes`, the branch pipeline is regenerated if a [`seed` event](Triggering) is received. If `no`, the pipeline has to be generated manually.
-* `pipeline-trigger` - defaults to `yes` - if `yes`, the branch pipeline is started if a [`push` event](Triggering) is received for this branch. If `no`, the pipeline has to be started manually or by any other mean (polling, etc.)
-
-Additional parameters:
-
-* `pipeline-commit` - name of the parameter which contains the commit or revision information to pass to the branch pipeline starting job. It defaults to `COMMIT` and will contain a Git commit or a Subversion revision for example.
-
 ## Custom strategies
 
 The default `seed` strategy can be configured at project or class level but the paths are hard coded and do not make for an easy reuse.
