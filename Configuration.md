@@ -127,6 +127,20 @@ projects:
 
 In this sample, the `test` project uses the `custom` branch strategy, which defines a different naming strategy for the seed jobs. See "[Branch strategies](Branch strategies)" for more details.
 
+## Project cached configuration
+
+Once a project has been seeded - its folder and seed job have been created - its actual configuration is saved in Jenkins and will be retrieved from this cache for all subsequent operations:
+
+* branch generation
+* branch pipeline generation
+* triggering
+
+This allows the project configuration to be isolated from any change occuring in the global configuration.
+
+In order to realign the project with the global configuration, regenerate the project, and branches which need to be aligned as well.
+
+> The only parameters which are not cached are the secret keys used for the [trigger connectors](Triggering).
+
 ## Default configuration
 
 If no YAML is defined, this is still a valid configuration. Default parameters are:
