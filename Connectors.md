@@ -1,4 +1,4 @@
-By default, only [GitHub WebHooks](GitHub) and [HTTP](HTTP) connectors are supported, but custom ones can be added.
+By default, only [GitHub WebHooks](GitHub), [BitBucket WebHooks](BitBucket) and [HTTP](HTTP) connectors are supported, but custom ones can be added.
 
 1. Create a plug-in which depends on the `seed` plugin.
 
@@ -41,6 +41,7 @@ SeedChannel.of("my-connector", "My connector to pilot my seeds");
 ## See also
 
 * [GitHub WebHooks](GitHub)
+* [BitBucket WebHooks](BitBucket)
 * [HTTP](HTTP)
 * [Extensions](Extensions)
 * [Triggering](Triggering)
