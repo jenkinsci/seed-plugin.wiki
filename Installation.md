@@ -10,7 +10,7 @@ As soon as installed, it's ready to be used, with some default [settings](Config
 
 Unless you use the predefined [Seed Docker image](Docker) to create your Jenkins instance, you'll have to create your seed job yourself.
 
-> You can create as many seed jobs as you need.
+> You can create as many seed jobs as you need, with different parameters.
 
 Create a _Freestyle project_ job, using any name  - but I think _seed_ is a good name.
 
@@ -29,6 +29,6 @@ In this sample, the SCM type is fixed to `git` while all other values depend on 
 
 ## See also
 
-* [Configuration](Configuration)
-* [SCM credentials](SCM credentials)
-* [Extensions](Extensions)
+* [Configuration](Configuration) - how to define some global parameters to control the naming strategies or additional behaviours
+* [SCM credentials](SCM credentials) - how to manage the SCM credentials for the seed jobs
+* [Extensions](Extensions) - how to extend the seed plugin
