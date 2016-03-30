@@ -33,3 +33,4 @@ See the following sections for more information:
 * [Triggering of pipelines](Triggering)
 * [Development](Development)
 * [Extensions](Extensions)
+* [BruJUG presentation](http://www.slideshare.net/DamienCoraboeuf/brujug-jenkins-pipeline-scalability)
