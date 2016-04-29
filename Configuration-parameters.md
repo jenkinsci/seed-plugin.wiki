@@ -19,6 +19,7 @@ Projects and classes share the same parameter list.
 | `seed` | Optional and defaults to the path defined by the [branching strategy](Branching strategies) | Specific path to the branch generator |
 | `pipeline-seed` | Optional and defaults to the path defined by the [branching strategy](Branching strategies) | Specific path to the branch seed |
 | `pipeline-start` | Optional and defaults to the path defined by the [branching strategy](Branching strategies) | Specific path to the branch pipeline starting job |
+| `project-destructor` | Boolean to enable the creation of a destructor job. Optional and defaults to `false` |
 
 ## See also
 
