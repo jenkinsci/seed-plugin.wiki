@@ -72,3 +72,14 @@ BitBucket | seed-bitbucket/ | seed-bitbucket-api/
 HTTP | seed-http/ | seed-http-api/
 
 The 0.x end points keep working, until version 2.x, but _must_ be replaced for the projects having been migrated to 1.x.
+
+In order to enable an end point for a project, configure the seed to use a connector name into the _Type of trigger authorised_ configuration parameter:
+
+* `none` or _blank_ - no end point
+* `github` - GitHub trigger authorised
+* `bitbucket` - BitBucket trigger authorised
+* `http` - HTTP trigger authorised
+
+> Hint: you can use a choice parameter in the Seed job and then pass the selection to the _Type of trigger authorised_ parameter of the _Project folder generation_ step.
+
+The secret token is configured through the _Secret token for trigger authorisation_ configuration parameter of the _Project folder generation_ step.
