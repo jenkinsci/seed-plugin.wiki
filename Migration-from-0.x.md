@@ -33,6 +33,7 @@ YAML element | Step configuration |
 project-class | Replace them by different seed jobs (1)
 branch-strategy | Replaced by a direct configuration of the naming strategy in the seed job configuration
 seed-expression | Project folder path + Project seed name
+destructor-expression | Project folder path + Project destructor name
 branch-seed-expression | Branch folder path + Branch seed name
 branch-start-expression | Branch start name
 branch-name-expression | Branch name
@@ -45,6 +46,7 @@ pipeline-commit | Event parameter which contains the commit
 pipeline-delete | Delete complete pipeline on branch deletion
 pipeline-auto | Regenerate pipeline when seed files changed
 pipeline-trigger | Triggers the pipeline start when commit received
+project-destructor | Project branch destructor
 
 ### Deprecated elements
 
