@@ -28,6 +28,7 @@ A custom strategy is declared in the [`strategies` section] of the configuration
 
 * `id` - required - identifier for the strategy
 * `seed-expression` - defaults to `${project}/${project}-seed` - path to the project seed
+* `destructor-expression` - defaults to `${project}/${project}-destructor` - path to the project branch destructor
 * `branch-seed-expression` - defaults to `${project}/${project}-*/${project}-*-seed` - path to the branch seed, where `*` is replaced at runtime by the branch name
 * `branch-start-expression` - defaults to `${project}/${project}-*/${project}-*-build` - path to the start job of a branch pipeline, where `*` is replaced at runtime by the branch name
 * `branch-name-expression` - defaults to `${branch}` - defines how to format the branch name when defining a job path
