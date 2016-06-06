@@ -2,7 +2,7 @@ In many circumstances, projects and branches will need to provide some credentia
 
 ## Jenkins credentials
 
-First of all, the credentials must be defined in Jenkins and their UUID must be accessed.
+First of all, the credentials must be defined in Jenkins and their UUID or ID must be known.
 
 ## Project credentials
 
@@ -10,15 +10,12 @@ SCM credentials are associated with a project when the _Project seed_ is created
 
 ## Configuration
 
-In order to configure the credentials, start by allowing the _Seed_ job to have a credentials parameter:
+In order to configure the credentials, start by allowing the _Seed_ job to fill the [_Project SCM credentials_ parameter](Configuration).
 
-![Credentials parameters](Seed_Parameter_Credentials.png)
+This parameter can then be used to configure the _Project folder generation_ step:
 
-This parameter can then be used to configure the _Project seed generator_ step:
-
+**TODO Screenshot **
 ![Seed project generator](Seed_Project_Generator_Credentials.png)
-
-> Note that the [Seed Docker image](Docker) has already a _seed_ job which is configured correctly.
 
 ## See also
 
