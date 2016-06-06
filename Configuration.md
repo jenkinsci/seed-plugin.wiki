@@ -54,6 +54,15 @@ In all expressions, the following replacements are taken into account:
 
 ## Event strategy
 
+If [SCM-based triggering](Triggering) is enabled for a project, the following parameters allow to control the propagation of events.
+
+Parameter | Default | Description
+----------|---------|-------------
+Delete complete pipeline on branch deletion | Yes | In case a deletion event is received for a branch, the default behaviour is to remove the whole branch folder. If this parameter is set to _No_, only the branch pipeline generator job will be deleted.
+Regenerate pipeline when seed files changed | Yes | By default, when an event is sent after the seed files have changed (`seed/seed.properties` or `seed/seed.groovy`), the pipeline is regenerated automatically. Set this parameter to _No_ to disable this behaviour. In this case, the pipeline will have to be (re)generated manually.
+Triggers the pipeline start when commit received | Yes | By default, any commit related event will trigger the corresponding branch pipeline to be started. Set this parameter to _No_ to disable this behaviour. In this case, the pipeline will have to be started manually.
+Event parameter which contains the commit | `COMMIT` | Name of the parameter of the branch pipeline starting job which must contain the commit/revision to build.
+
 ## Project cached configuration
 
 Once a project has been seeded - its folder and seed job have been created - its actual configuration is saved in Jenkins and will be retrieved from this cache for all subsequent operations:
