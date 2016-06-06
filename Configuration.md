@@ -1,131 +1,58 @@
-The Seed plug-in is configured using a YAML structure, provided using:
+The configuration of a [Seed job](Installation) contains all the needed information
+to generate several projects.
 
-* a file
-* or a URL
-* or a direct content
+## Project parameters
 
-in the Jenkins global settings:
+Those parameters are specific to the project being generated and are usually either fixed or provided through [job parameters](Installation).
 
-![Seed configuration](Configure_System.png)
+Parameter | Default | Description
+----------|---------|-------------
+Project identifier | Required | Unique ID of the project - usually given as a parameter of the Seed job
+Project SCM type | Required | Type of SCM for the project. Must be unique for all branches of the project. As of now, only `git` and `svn` are supported.
+Project SCM URL | Required | URL to the project SCM. For Subversion, this must be the URL to the project base, without `trunk` or branch path.
+Project SCM credentials | None | If access to the project SCM needs authentication, the credentials must be provided here. See [SCM credentials](SCM credentials) for more details.
+Type of trigger authorised | None | If the generated project must have pipeline events [triggered](Triggering) from SCM events, then the type of end point must be provided here. See [Triggering](Triggering) for more information.
+Secret token for trigger authorisation | None | If triggering from SCM events must be secured, a token must be provided here. See [Triggering](Triggering) for more information.
 
-## Overview
+## Pipeline configuration
 
-This global configuration must not be confused with the [generation configuration](Generation), stored at branch level, to configure the actual generation of pipelines.
+Those parameters define some global aspects of the pipeline generations. They are usually fixed at Seed job level and define a whole class of generated projects.
 
-This is explained by the figure below:
+Parameter | Default | Description
+----------|---------|-------------
+Project branch destructor | No | Check if a branch destructor job must be generated at the same level of the branch generator job. This job takes the branch name as a unique parameter and will destroy the branch folder.
+Commit/revision parameter | |
+Authorisations for the project | None | Authorisations to grant to the generated project folder. See the [authorisations documentation](Authorisations) for more information.
+Extra Branch SCM parameter | No | Asks for an extra _Branch SCM_ parameter when generating a branch. See [Branch SCM path](Branch SCM path) for more information.
+Extra branch parameters | None | Allows to define extra parameters when generating a branch. See [Extensions](Extensions) for more information.
+Extra DSL for project generation | None | Allows to define extra steps to run when generating a project. See [Extensions](Extensions) for more information.
+Extra DSL for pipeline generation | None | Allows to define extra steps to run when generating a branch. See [Extensions](Extensions) for more information.
+Disable DSL scripts | No | By default, when generating a branch, both property files and Groovy DSL files are allowed to define a pipeline. Setting this flag will disallow a branch to be generated from a DSL script. This is useful when you want to enforce that a given class of projects can only be generated through pipeline descriptors based on property files. See [Generation](Generation) for more information.
 
-![Configuration overview](Overview_Configuration.png)
+## Naming strategy
 
-The YAML settings will be used to configure the projects and their branch structure, using:
-* [naming strategies](Branch strategies) for the folders, the seed jobs and the pipeline starting jobs
-* [extensions](Extensions) for the project or branch seed jobs
+A project is associated with a naming strategy which allows to compute the paths of the different items of a pipeline.
 
-On the other hand, the pipeline generation configuration is done using a `seed.groovy` or `seed.properties` file, stored directly in the branch. See the [generation documentation](Generation) for more details.
+Parameter | Default | Description
+----------|---------|-------------
+Project folder path | `${project}` | Name of the project folder
+Branch folder path | `${project}-${branch}` | Name of the branch folder _relative_ to the project folder
+Project seed name | `${project}-seed` | Name of the job, in the project folder, which is used to generate branch folders
+Project destructor name | `${project}-destructor` | Name of the job, in the project folder, which is used to remove branch folders (see also the _Project branch destructor_ parameter in the _Pipeline configuration_)
+Branch seed name | `${project}-${branch}-seed` | Name of the job, in the branch folder, which generates or regenerates a branch pipeline
+Branch start name | `${project}-${branch}-build` | Name of the job, in the branch folder, which starts the branch pipeline for a given commit
+Branch name | `${branch}` | Expression which is used to translate the SCM branch name into a name useable for the creation of folders and jobs. Before this expression is evaluated, any defined branch prefix is removed (see below) and the name is normalised: any character other than `A-Za-z0-9._-` is replaced by a `-`
+Ignored branch prefixes | None | When translating a SCM branch into a useable name (see just above), defines the list of prefixes to remove. In a SVN world, this will typically contain `branches/`
 
-## Settings
+In all expressions, the following replacements are taken into account:
 
-The configuration parameters are available:
+* `${PROJECT}` or `${BRANCH}` - name of the project or the branch in `UPPERCASE`
+* `${PROJECT_}` or `${BRANCH_}` - name of the project or the branch in `UPPERCASE` and dashes (`-`) are replaced by underscores (`_`)
+* `${project}` or `${branch}` - name of the project or the branch in `lowercase`
+* `${Project}` or `${Branch}` - name of the project or the branch, capitalised
+* any other unsupported replacement expression will be left as is
 
-* globally - at the root of the YAML file
-* for a given section, a project or something else (a class, a strategy, etc.)
-
-For example, the following configuration:
-
-```yaml
-github-enabled: no
-projects:
-   - id: test
-     github-enabled: yes
-```
-
-disables the [GitHub connector](GitHub) for all projects but for the `test` one.
-
-## Project configuration
-
-By default, any project is automatically configured but this behaviour can be disabled using the `auto-configure` parameter:
-
-```yaml
-# Disables auto configuration
-# Now, the projects must be explicitely configured
-auto-configure: no
-```
-
-To configure a project, add an object in the `project` section, with a required `id` field:
-
-```yaml
-projects:
-   - id: "project"
-     # Project configuration
-```
-
-Project configuration parameters are listed below. Each of them, but the `id`, the `name` and the `project-class`, can be also configured globally.
-
-Basic parameters:
-
-* `id` - required - not global - unique identifier for the project. For a [GitHub](GitHub) project, it is typically the name of the repository, like `nemerosa/seed`
-* `name` - not global - string to use when using the project to generate or trigger seed jobs. By default, it is the part after the last slash in the `id`, like `seed` if `id` is `nemerosa/seed`
-* `project-class` - not global - name of a project class to get configuration from (see _Project classes_ below)
-
-Strategy parameters:
-
-* `branch-strategy` - gets the branch strategy to be used. By default, it is set to `seed` and points to the default [branch strategy](Branch strategies). Any other `branch-strategy` must be defined in the `strategies` list (see below).
-
-The selected strategy can be also associated with additional parameters.
-
-## Project classes
-
-The `classes` section declares a list of classes which define common and reuseable parameters. A class can be referred by:
-
-* the `project-class` of a project
-* the `project-class` of another class
-* a parameter in a seed connector or generator
-
-A class can define any parameter allowed for a project, but for the `name`. Its `id` is used to identify the class itself.
-
-For example:
-
-```yaml
-github-enabled: no
-classes:
-   - id: github
-     github-enabled: yes
-     github-secret-key: ABCDEF
-projects:
-   - id: repository/one
-     project-class: github
-   - id: repository/two
-     project-class: github
-```
-
-In this sample, projects `one` and `two` are referring to the same `github` class, which defines common parameters for the GitHub connection.
-
-## Branch strategies
-
-[Branch strategies](Branch strategies) define how the seed jobs are structured for a project (folder and job names).
-
-If the default `seed` branch strategy is not used, additional ones can be configured in the `strategies` section and referred to using the `branch-strategy` parameter in a project or a class.
-
-For example:
-
-```yaml
-strategies:
-  - id: custom
-    seed-expression: "${PROJECT}/${PROJECT}_GENERATOR"
-    branch-seed-expression: "${PROJECT}/${PROJECT}_*/${PROJECT}_*_GENERATOR"
-    branch-start-expression: "${PROJECT}/${PROJECT}_*/${PROJECT}_*_010_BUILD"
-    branch-name-expression: "${BRANCH}"
-    branch-name-prefixes:
-      - "branches/"
-    commit-parameter: "REVISION"
-classes:
-   - id: custom-pipeline
-     branch-strategy: custom
-projects:
-   - id: test
-     project-class: custom-pipeline
-```
-
-In this sample, the `test` project uses the `custom` branch strategy, which defines a different naming strategy for the seed jobs. See "[Branch strategies](Branch strategies)" for more details.
+## Event strategy
 
 ## Project cached configuration
 
@@ -135,26 +62,15 @@ Once a project has been seeded - its folder and seed job have been created - its
 * branch pipeline generation
 * triggering
 
-This allows the project configuration to be isolated from any change occuring in the global configuration.
+This allows the project configuration to be isolated from any change occurring in the origin seed job.
 
-In order to realign the project with the global configuration, regenerate the project, and branches which need to be aligned as well.
-
-> The only parameters which are not cached are the secret keys used for the [trigger connectors](Triggering).
-
-## Default configuration
-
-If no YAML is defined, this is still a valid configuration. Default parameters are:
-
-* projects are automatically configured using the project ID given to the seed connectors or generators
-* the default [branch strategy](Branch strategies) is `seed`
-* [HTTP](HTTP) and [GitHub](GitHub) connectors are automatically configured and not secured
-
-## Configuration parameters
-
-See [Configuration parameters](Configuration parameters) for the list of all configuration parameters.
+In order to realign the project with its seed, regenerate the project. Unless regenerated themselves, the
+existing branches are not impacted.
 
 ## See also
 
 * [Installation](Installation)
+* [Generation](Generation)
+* [Extensions](Extensions)
 * [Authorisations](Authorisations)
-* [Branch strategies](Branch strategies)
+* [Triggering](Triggering)

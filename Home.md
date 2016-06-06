@@ -32,7 +32,8 @@ Note that the names and contents of the different levels of seed jobs can be con
 
 See the following sections for more information:
 
-* [Installation](Installation) - how get started
+* [Installation](Installation)
+* [Quick start](Quick start) - **TODO**
 * [Configuration](Configuration)
 * [Generation of pipelines](Generation)
 * [Triggering of pipelines](Triggering)
