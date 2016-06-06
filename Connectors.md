@@ -6,7 +6,7 @@ By default, only [GitHub WebHooks](GitHub), [BitBucket WebHooks](BitBucket) and 
 
 3. Implement the `getUrlName()` and the `SeedEvent extractEvent(StaplerRequest req)` methods.
 
-The `getUrlName()` returns the URL path after the Jenkins root. For example, if your connector returns `my-connector` and if your Jenkins instance runs at `http://localhost:8080/jenkins`, your end point will be available at `http://localhost:8080/jenkins/my-connector`.
+The `getUrlName()` returns the URL path after the Jenkins root. For example, if your connector returns `my-connector-api` and if your Jenkins instance runs at `http://localhost:8080/jenkins`, your end point will be available at `http://localhost:8080/jenkins/my-connector-api`.
 
 The `extractEvent` receives the incoming request, always a `POST`, and must extract information in order to create a `SeedEvent` which will be used by the Seed plugin to carry out [operations](Triggering) like creating a branch, starting a pipeline, etc.
 
