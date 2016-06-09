@@ -12,6 +12,7 @@ Project SCM type | Required | Type of SCM for the project. Must be unique for al
 Project SCM URL | Required | URL to the project SCM. For Subversion, this must be the URL to the project base, without `trunk` or branch path.
 Project SCM credentials | None | If access to the project SCM needs authentication, the credentials must be provided here. See [SCM credentials](SCM credentials) for more details.
 Type of trigger authorised | None | If the generated project must have pipeline events [triggered](Triggering) from SCM events, then the type of end point must be provided here. See [Triggering](Triggering) for more information.
+Trigger identifier | None | Trigger identifier, used to identify the project in the event sent by the trigger source. If blank, the project name is taken instead. For example, for the [`github`](GitHub) trigger type, the project identifier must be the _full name_ of the project, like `nemerosa/ontrack`, even if the _project_ is left to be `ontrack` only. See the [GitHub](GitHub) documentation for more information.
 Secret token for trigger authorisation | None | If triggering from SCM events must be secured, a token must be provided here. See [Triggering](Triggering) for more information.
 
 ## Pipeline configuration
