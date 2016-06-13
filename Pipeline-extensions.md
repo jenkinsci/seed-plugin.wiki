@@ -1,6 +1,6 @@
 By default, the generated _branch seed_ job just creates the [branch pipeline](Generation).
 
-In some contexts, some additional steps might need to be added in order to setup additional tools for the branch (like instantiating an [Ontrack template](https://github.com/nemerosa/ontrack) for example).
+In some contexts, some additional steps might need to be added in order to perform some additional Migration of web hooks for the branch.
 
 > Note that the preferred way to perform such actions is to make them part of the [pipeline definition](Generation).
 

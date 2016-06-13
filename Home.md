@@ -4,7 +4,10 @@ Seed Jenkins plug-in
 The Seed project aims to help automating the generation and management of pipelines
 for branches of a project in Jenkins.
 
+Quick links:
+
 * [Quick start](Quick start)
+* [Migration from 0.x](Migration from 0.x)
 
 Before diving into the documentation, you can also watch the following video material:
 
@@ -13,14 +16,14 @@ Before diving into the documentation, you can also watch the following video mat
 
 The Seed plug-in allows a separation a responsibilities:
 
-![Overview teams](https://raw.githubusercontent.com/wiki/jenkinsci/seed-plugin/TeamWork.png)
+![Overview teams](TeamWork.png)
 
 * the Jenkins team designs and tests pipeline libraries...
 * the development teams use and configure those pipeline libraries for their projects.
 
 Its behaviour is illustrated by the diagram below:
 
-![Implementation overview](https://raw.githubusercontent.com/wiki/jenkinsci/seed-plugin/ImplementationOverview.png)
+![Implementation overview](ImplementationOverview.png)
 
 * having an initial _Seed_ job to generate/update _Project seed_ jobs
 * each project is hold in its own [folder](https://wiki.jenkins-ci.org/display/JENKINS/CloudBees+Folders+Plugin)

@@ -83,3 +83,8 @@ In order to enable an end point for a project, configure the seed to use a conne
 > Hint: you can use a choice parameter in the Seed job and then pass the selection to the _Type of trigger authorised_ parameter of the _Project folder generation_ step.
 
 The secret token is configured through the _Secret token for trigger authorisation_ configuration parameter of the _Project folder generation_ step.
+
+## Breaking changes
+
+* automatic start of pipelines upon (re)generation is now disabled and not configurable any longer. The DSL script or pipeline library must trigger the start of the pipeline explicitely, using the `queue` method (see [Generation](Generation)).
+* the URI of the end points have evolved, to allow both v0 and v1 versions in a backward compatible mode (see above, _Migration of web hooks_)

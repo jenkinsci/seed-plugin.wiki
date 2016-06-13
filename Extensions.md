@@ -29,7 +29,7 @@ This `BRANCH_PARAM` value will be available in the _branch seed_ parameter and a
 
 ## Branch SCM path
 
-See [Branch SCM path](Branch SCM path).
+See [Branch SCM path](Branch SCM path). This is a particular case of branch parameter.
 
 ## Connectors
 

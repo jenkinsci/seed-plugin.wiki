@@ -38,14 +38,14 @@ Two connectors are supported, but other ones can be added using [extensions](Ext
 
 ## Automatic triggers
 
-By default, triggering the _project seed_ will of course create a _branch seed_ but also:
+By default, triggering the _project seed_ will of course create a _branch seed_ but also trigger the _branch seed_ immediately after its creation.
 
-1. trigger the _branch seed_ immediately after its creation
-1. trigger the branch pipeline
+If you want to disable the branch seed to be fired immediately, you can set the [_Regenerate pipeline when seed files changed_](Configuration) parameter to _No_.
 
-In the same spirit, each time the _branch seed_ is fired, the branch pipeline will also be triggered upon creation.
+If you want to start the pipeline upon (re)generation, you have to define this behavior directly in the [DSL script or pipeline library](Generation).
 
 ## See also
 
 * [Configuration](Configuration)
 * [Connectors](Connectors)
+* [Generation](Generation)

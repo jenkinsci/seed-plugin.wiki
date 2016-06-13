@@ -13,7 +13,7 @@ This kind of situation should be avoided but does exist in some projects where t
 
 To enable this feature on a project, you can [configure](Configuration) the project and enable the _Extra Branch SCM parameter_.
 
-For a project which has this parameter set to _Yes_, an additional `BRANCH_SCM` parameter is available when generating or updating a branch from the _project seed_. This parameter is used in the _branch seed_ to download the [Seed configuration](Generation) and is available for the branch pipeline script.
+For a project which has this parameter set to _Yes_, an additional [`BRANCH_SCM` parameter](Generation) is available when generating or updating a branch from the _project seed_. This parameter is used in the _branch seed_ to download the [Seed configuration](Generation) and is available for the branch pipeline script.
 
 > Note that the `SEED_BRANCH` and the `BRANCH` are still available and keep their meaning - that would be in this case the branch "name"
 
