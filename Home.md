@@ -16,14 +16,14 @@ Before diving into the documentation, you can also watch the following video mat
 
 The Seed plug-in allows a separation a responsibilities:
 
-![Overview teams](home-teamwork.png)
+![Overview teams](https://raw.githubusercontent.com/wiki/jenkinsci/seed-plugin/home-teamwork.png)
 
 * the Jenkins team designs and tests pipeline libraries...
 * the development teams use and configure those pipeline libraries for their projects.
 
 Its behaviour is illustrated by the diagram below:
 
-![Implementation overview](home-implementation.png)
+![Implementation overview](https://raw.githubusercontent.com/wiki/jenkinsci/seed-plugin/home-implementation.png)
 
 * having an initial _Seed_ job to generate/update _Project seed_ jobs
 * each project is hold in its own [folder](https://wiki.jenkins-ci.org/display/JENKINS/CloudBees+Folders+Plugin)
