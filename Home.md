@@ -16,7 +16,7 @@ Before diving into the documentation, you can also watch the following video mat
 
 The Seed plug-in allows a separation a responsibilities:
 
-![Overview teams](TeamWork.png)
+![Overview teams](home-teamwork.png)
 
 * the Jenkins team designs and tests pipeline libraries...
 * the development teams use and configure those pipeline libraries for their projects.
