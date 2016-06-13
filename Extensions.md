@@ -21,11 +21,15 @@ It is possible to allow for additional parameters which are entered at project s
 
 This is done at [configuration](Configuration) level - by declaring _Extra branch parameters_ for the project. Each parameter is a name and a description. Parameters will be entered as string parameters.
 
-**TODO Example screenshot(s) - definition, entering, usage**
+For example:
 
-For a project using the `my-class` class, when its _project seed_ job is fired, an additional parameter `BRANCH_PARAM` will be requested, on top of the Seed default `BRANCH` parameter.
+![Branch parameters definition](extension-branch-parameters-definition.png)
 
-This `BRANCH_PARAM` value will be available in the _branch seed_ parameter and also in the pipeline script, like in `seed/seed.groovy`.
+When a project seed, generated for this definition, is fired, those extra parameters will be asked to the user:
+
+![Branch parameters entry](extension-branch-parameters-entry.png)
+
+In this sample, the `OWNER` and `BRANCH_TYPE` values will be available in the [pipeline script](Generation).
 
 ## Branch SCM path
 
