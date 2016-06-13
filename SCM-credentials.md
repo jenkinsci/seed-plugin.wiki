@@ -6,16 +6,17 @@ First of all, the credentials must be defined in Jenkins and their UUID or ID mu
 
 ## Project credentials
 
-SCM credentials are associated with a project when the _Project seed_ is created. Their UUID is available as `PROJECT_SCM_CREDENTIALS` and this variable can be accessed in all scripts.
+SCM credentials are associated with a project when the _Project seed_ is created. Their UUID is available as `PROJECT_SCM_CREDENTIALS` and this variable can be accessed in all [scripts](Generation).
 
 ## Configuration
 
-In order to configure the credentials, start by allowing the _Seed_ job to fill the [_Project SCM credentials_ parameter](Configuration).
+In order to configure the credentials, start by allowing the _Seed_ job to fill the [_Project SCM credentials_ parameter](Configuration):
 
-This parameter can then be used to configure the _Project folder generation_ step:
+![SCM Credentials parameter](scm-credentials-parameters.png)
 
-**TODO Screenshot **
-![Seed project generator](Seed_Project_Generator_Credentials.png)
+Then parameter can then be used to configure the _Project folder generation_ step:
+
+![SCM Credentials configuration](scm-credentials-configuration.png)
 
 ## See also
 

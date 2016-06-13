@@ -8,24 +8,7 @@ generated project seed job.
 
 ## Example
 
-**TODO Screenshot **
-
-Declare an extension and a class which refers to it:
-
-```yaml
-extensions:
-  - id: shell
-    dsl: |
-      steps {
-         shell "echo Run in the project seed"
-      }
-classes:
-   - id: my-class
-     project-seed-extensions:
-        - shell
-```
-
-The DSL snippet defines a simple sample step.
+![Project extension](extension-project.png)
 
 > [Remember](Generation) that `SEED_PROJECT`, `SEED_BRANCH` and `BRANCH` are injected as environment variables in the branch seed job.
 

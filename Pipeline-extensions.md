@@ -12,26 +12,7 @@ generated project seed job.
 
 ## Example
 
-**TODO Screenshot **
-
-```yaml
-extensions:
-  - id: ontrack
-    dsl: |
-      configure { node ->
-          node / 'builders' / 'net.nemerosa.ontrack.jenkins.OntrackDSLStep' {
-             'usingText' true
-             'scriptText' "ontrack.branch(SEED_PROJECT, 'template').instance(SEED_BRANCH, [branch: BRANCH])"
-             'injectEnvironment' 'SEED_PROJECT,SEED_BRANCH,BRANCH'
-             'injectProperties' ''
-             'ontrackLog' true
-          }
-      }
-classes:
-   - id: ontrack
-     pipeline-generator-extensions:
-        - ontrack
-```
+![Pipeline extension](extension-pipeline.png)
 
 > [Remember](Generation) that `SEED_PROJECT`, `SEED_BRANCH` and `BRANCH` are injected as environment variables in the branch seed job.
 

@@ -7,7 +7,7 @@ The GitHub is optionally protected by a token. This token must be configured in 
 
 ## Seed configuration
 
-The Seed used to generate a project must have its _Type of trigger authorised_ parameter set to `bitbucket`.
+The Seed used to generate a project must have its _Type of trigger authorised_ parameter set to `github`.
 
 ## GitHub configuration
 
@@ -35,4 +35,4 @@ Now, whenever an event happens in your repository, the Seed hook will be called 
 
 To enable security, generate a secure token using your favourite tool (or look at the [GitHub documentation](https://developer.github.com/webhooks/securing/)) and store it in your Seed configuration. It's better to use a distinct token per project, but nothing prevents you to store it in the global configuration.
 
-**TODO Screenshot for configuration**
+See the [Quick start](Quick start) for an example of such a parameter for the secret token.

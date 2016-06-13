@@ -83,7 +83,7 @@ curl -X POST http://localhost/jenkins/seed-http-api/commit?project=PROJECT&branc
 
 To enable security, generate a secure token using your favourite tool and store it in your Seed configuration. It's better to use a distinct token per project, but nothing prevents you to store it in the global configuration.
 
-**TODO Screenshot for configuration**
+See the [Quick start](Quick start) for an example of such a parameter for the secret token.
 
 The token must then be passed as a `X-Seed-Token` HTTP header. For example, using Curl:
 
