@@ -4,6 +4,8 @@ Seed Jenkins plug-in
 The Seed project aims to help automating the generation and management of pipelines
 for branches of a project in Jenkins.
 
+* [Quick start](Quick start)
+
 Before diving into the documentation, you can also watch the following video material:
 
 * [Jenkins User Conference, London, June 1025](https://www.youtube.com/watch?v=DC6e9mhYOg8)
