@@ -56,11 +56,14 @@ For this sample, we'll start with a very simple file. Just add in your project, 
 ```groovy
 job("${SEED_PROJECT}-${SEED_BRANCH}-build") {
    description "Building the ${BRANCH} branch."
+   parameters {
+      stringParam('COMMIT', 'HEAD', 'Commit to build')
+   }
    scm {
       git {
          remote {
              url PROJECT_SCM_URL
-             branch "origin/${BRANCH}"
+             branch '${COMMIT}'
          }
          extensions {
              wipeOutWorkspace()

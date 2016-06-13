@@ -8,7 +8,19 @@ As an example, you can have a look at the [Seed pipeline demo](https://github.co
 
 ### Getting access to the properties
 
-> How to access the seed.properties from the pipeline?
+The `seed/seed.properties` file can be used both to refer to the pipeline library and to configure it.
+
+To access this file in the `seed.groovy` file of library, you can use:
+
+```groovy
+def dslProperties = new Properties()
+def dslPropertiesStream = streamFileFromWorkspace('seed/seed.properties')
+try {
+    dslProperties.load(dslPropertiesStream)
+} finally {
+    dslPropertiesStream.close()
+}
+```
 
 ### Testing the pipeline library
 
