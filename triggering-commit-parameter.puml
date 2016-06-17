@@ -1,0 +1,11 @@
+@startuml
+entity SCM
+control Seed
+entity ProjectConfig
+control StartJob
+
+SCM -> Seed: Push event (commit: xxx)
+Seed -> ProjectConfig: Get commit parameter
+ProjectConfig --> Seed: 'COMMIT'
+Seed -> StartJob: Run('COMMIT': xxx)
+@enduml

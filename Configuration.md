@@ -22,7 +22,6 @@ Those parameters define some global aspects of the pipeline generations. They ar
 Parameter | Default | Description
 ----------|---------|-------------
 Project branch destructor | No | Check if a branch destructor job must be generated at the same level of the branch generator job. This job takes the branch name as a unique parameter and will destroy the branch folder.
-Commit/revision parameter | |
 Authorisations for the project | None | Authorisations to grant to the generated project folder. See the [authorisations documentation](Authorisations) for more information.
 Extra Branch SCM parameter | No | Asks for an extra _Branch SCM_ parameter when generating a branch. See [Branch SCM path](Branch SCM path) for more information.
 Extra branch parameters | None | Allows to define extra parameters when generating a branch. See [Extensions](Extensions) for more information.

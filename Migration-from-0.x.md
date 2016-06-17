@@ -46,7 +46,6 @@ branch-seed-expression | Branch folder path + Branch seed name
 branch-start-expression | Branch start name
 branch-name-expression | Branch name
 branch-name-prefixes | Ignored branch prefixes
-commit-parameter | Commit/revision parameter
 branch-parameters | Extra branch parameters
 branch-scm | Extra Branch SCM parameter
 authorisations | Authorisations for the project
@@ -62,6 +61,7 @@ YAML element | Step configuration |
 ---|---
 auto-configure | Not supported any longer
 projects | Direct configuration of projects is no longer supported (1)
+commit-parameter | Not used any longer - see _Event parameter which contains the commit_
 pipeline-start-auto | Not supported any longer - the decision to start a job or not at pipeline generation time belongs to the pipeline script or library, where a better control is possible, using typically the [queue](https://github.com/jenkinsci/job-dsl-plugin/wiki/Job-DSL-Commands) method
 pipeline-generator-property-path | The seed plug-in will always look into `seed/seed.properties` and `seed/seed.groovy` - this is no longer configurable
 

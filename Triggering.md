@@ -36,6 +36,62 @@ Two connectors are supported, but other ones can be added using [extensions](Ext
 * [HTTP API](HTTP)
 * [GitHub Web hook](GitHub)
 
+## Commit to build
+
+When a hook sends a _push_ event, it will also pass the information about the commit to build.
+
+![Commit parameter](triggering-commit-parameter.png)
+
+The Seed plug-in will extract the _commit_ information from the event and pass it to the start of the pipeline using the `COMMIT` job parameter. This is the responsibility of the pipeline start job to use this information (see examples below).
+
+> The `COMMIT` parameter can be changed using the _Event parameter which contains the commit_ [configuration parameter](Configuration) (`REVISION` for a Subversion based project for example).
+
+### Git sample
+
+No specific [configuration](Configuration) is needed at Seed level since the default `COMMIT` parameter sounds like a good default.
+
+A pipeline start job will typically include the following DSL script:
+
+```groovy
+scm {
+   git {
+      remote {
+          url PROJECT_SCM_URL
+          branch '${COMMIT}'
+      }
+      extensions {
+          wipeOutWorkspace()
+          localBranch BRANCH
+      }
+   }
+}
+```
+
+> Note that the `${COMMIT}` is in a single quote string - it must not (and cannot) be resolved at pipeline generation time.
+
+### Subversion sample
+
+In a Subversion based pipeline, it might be a good idea (or not) to replace the `COMMIT` parameter by a `REVISION` one. This is not at all compulsory and using `COMMIT` is just as fine.
+
+To use `REVISION` instead of `COMMIT`, [configure](Configuration) the Seed this way:
+
+![Revision vs Commit](triggering-subversion-revision.png)
+
+A pipeline start job will typically include the following DSL script:
+
+```groovy
+scm {
+  svn {
+      location("${PROJECT_SCM_URL}/${BRANCH}@\${REVISION}") {
+          directory '.'
+          credentials PROJECT_SCM_CREDENTIALS as String
+      }
+  }
+}
+```
+
+> Note the escaping for the `${REVISION}` parameter - this parameter is used only at runtime, and not at pipeline generation time.
+
 ## Automatic triggers
 
 By default, triggering the _project seed_ will of course create a _branch seed_ but also trigger the _branch seed_ immediately after its creation.
