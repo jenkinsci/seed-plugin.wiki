@@ -11,7 +11,7 @@ Quick links:
 
 Before diving into the documentation, you can also watch the following video material:
 
-* [Jenkins User Conference, London, June 1025](https://www.youtube.com/watch?v=DC6e9mhYOg8)
+* [Jenkins User Conference, London, June 2015](https://www.youtube.com/watch?v=DC6e9mhYOg8)
 * [BruJUG presentation, Brussels, March 2016](http://www.slideshare.net/DamienCoraboeuf/brujug-jenkins-pipeline-scalability)
 
 The Seed plug-in allows a separation a responsibilities:
