@@ -45,4 +45,4 @@ See the following sections for more information:
 * [Development](Development)
 * [Extensions](Extensions)
 
-> This documentation is suitable for the versions 1.x of the Seed plug-in. For the migration from the versions 0.x, please look at this [link](Migration from 0.x).
+> This documentation is suitable for the versions 1.x and 2.x of the Seed plug-in. For the migration from the versions 0.x, please look at this [link](Migration from 0.x).
