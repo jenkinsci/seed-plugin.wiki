@@ -28,6 +28,7 @@ Extra branch parameters | None | Allows to define extra parameters when generati
 Extra DSL for project generation | None | Allows to define extra steps to run when generating a project. See [Extensions](Extensions) for more information.
 Extra DSL for pipeline generation | None | Allows to define extra steps to run when generating a branch. See [Extensions](Extensions) for more information.
 Disable DSL scripts | No | By default, when generating a branch, both property files and Groovy DSL files are allowed to define a pipeline. Setting this flag will disallow a branch to be generated from a DSL script. This is useful when you want to enforce that a given class of projects can only be generated through pipeline descriptors based on property files. See [Generation](Generation) for more information.
+Script directory | `seed` | In some cases, you might want to use a custom directory to store the `seed.properties` or the `seed.groovy` file. It defaults to `seed` by default. If you want to store those files at the root, use `.` as a value for this property (dot).
 
 ## Naming strategy
 
