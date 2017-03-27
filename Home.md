@@ -6,8 +6,8 @@ for branches of a project in Jenkins.
 
 Quick links:
 
-* [Quick start](Quick start)
-* [Migration from 0.x](Migration from 0.x)
+* [[Quick start]]
+* [[Migration from 0.x]]
 
 Before diving into the documentation, you can also watch the following video material:
 
