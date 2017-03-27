@@ -13,6 +13,7 @@ Before diving into the documentation, you can also watch the following video mat
 
 * [Jenkins User Conference, London, June 2015](https://www.youtube.com/watch?v=DC6e9mhYOg8)
 * [BruJUG presentation, Brussels, March 2016](http://www.slideshare.net/DamienCoraboeuf/brujug-jenkins-pipeline-scalability)
+* [All Day DevOps 2016](https://devops.com/one-team-5000-jobs-life-devops-jungle/)
 
 The Seed plug-in allows a separation a responsibilities:
 
