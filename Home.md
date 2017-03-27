@@ -6,8 +6,8 @@ for branches of a project in Jenkins.
 
 Quick links:
 
-* [Quick start](Quick\ start)
-* [Migration from 0.x](Migration\ from\ 0.x)
+* [Quick start](Quick start)
+* [Migration from 0.x](Migration from 0.x)
 
 Before diving into the documentation, you can also watch the following video material:
 
@@ -38,7 +38,7 @@ Note that the names and contents of the different levels of seed jobs can be con
 See the following sections for more information:
 
 * [Installation](Installation)
-* [Quick start](Quick\ start)
+* [Quick start](Quick start)
 * [Configuration](Configuration)
 * [Generation of pipelines](Generation)
 * [Triggering of pipelines](Triggering)
